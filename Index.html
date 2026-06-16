@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Voter eligibility</title>
+</head>
+<body>
+<h3>Voter Info</h3>
+<script>
+let name=prompt("Enter ur goodname pls: ");
+let age=prompt("Enter ur age pls: ");
+age=Number(age);
+var status;
+if(age>=18){
+	status="eligible";
+}
+else{
+	status="not eligible";
+}
+document.write("<table border='1'>");
+document.write("<tr><th>Name</th><th>Age</th><th>Eligibility</th></tr>");
+document.write("<tr>");
+document.write("<td>"+name+"</td>");
+document.write("<td>"+age+"</td>");
+document.write("<td>"+status+"</td>");
+document.write("</tr>");
+document.write("</table>");
+</script>
+</body>
+</html>
+
